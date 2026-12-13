@@ -12,7 +12,7 @@ def chunk(items: list, size: int) -> list[list]:
     """
     if size < 1:
         raise ValueError("size must be at least 1")
-    return [items[start : start + size] for start in range(0, len(items) - size + 1, size)]
+    return [items[start : start + size] for start in range(0, len(items), size)]
 
 
 def total(values: list[int]) -> int:
